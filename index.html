@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Habit Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-stars"></div>
+
+    <div class="app-container">
+
+<header class="header">
+    <div>
+    
+<h1>💕HabitBloom💕</h1>
+<p class="subtitle">Little habits, magical growth🌸</p>
+    </div>
+
+<button id="themeToggle"class="theme-btn">
+    🌙
+</button>
+</header>
+
+<section class="stats-section">
+
+    <div class="stat-card streak-card">
+        <h3>🔥Streak</h3>
+        <span id="streakCount">8</span>
+    </div>
+
+    <div class="stat-card progress-card">
+        <h3>🌱Progress</h3>
+        <div class="progress-ring" id="progressRing">
+            <span id="progressPercent">0%</span>
+        </div>
+    </div>
+</section>
+
+<section class="water-tracker">
+    <h2>💧Water Intake</h2>
+    <div class="water-controls">
+        <button id="decreaseWater"class="water-btn">
+            -
+        </button>
+
+        <div class="water-display">
+            <span id="waterCount">0</span> 
+            <p>Glasses</p>
+        </div>
+
+        <button id="increaseWater"class="water-btn">
+            +
+        </button>
+    </div>
+
+    <div class="water-progress-container">
+        <div class="water-progress-bar">
+        <div id="waterProgress"></div>
+</div>
+    
+<p>Goal: 8 Glasses</p>
+</div>
+</section>
+
+<section class="affirmation-card">
+    <h2>💖Daily Magic</h2>
+    <p id="affirmationText">
+        "You are becoming stronger one habit at a time."
+    </p>
+    </section>
+
+    <section class="habit-form">
+        <input
+         type="text"
+         id="habitInput"
+         placeholder="Add a magical habit..."
+         maxlength="50"
+    >
+
+    <select id="categorySelect">
+
+        <option value="🏥health">🏥Health</option>
+        <option value="📖study">📖Study</option>
+        <option value="💻coding">💻Coding</option>
+        <option value="💅selfcare">💅Selfcare</option>
+        <option value="🏃‍♂️fitness">🏃‍♂️Fitness</option>
+    </select>
+
+    <button id="addHabitBtn">🌟Add Habit</button>
+</section>
+<section class="habit-section">
+    <div class="section-title">
+        <h2>🌸Today's Habits</h2>
+        <button id="resetBtn">
+            Reset Day
+        </button>
+    </div>
+
+    <ul id="habitList">
+        <!-- Habit Example -->
+     
+        <li class="habit-item">
+            <input
+                type="checkbox"
+                    class="habit-checkbox">
+
+                    <div>
+                        <span class="habit-category">🏥Health</span>
+                        <p class="habit-text">Drink 8 glasses of water</p>
+                    </div>
+
+                    <button class="delete-btn">
+                        🗑️
+                    </button>
+        </li>
+    </ul>
+    </section>
+
+    <section class="achievement-section">
+        <h2>🏆Achievements</h2>
+
+        <div class="achievement-grid">
+
+        <div class="achievement-card">
+            <h3>💧Water Queen</h3>
+            </div>
+
+            <div class="achievement-card">
+                <h3>🌟Habit Star</h3>
+            </div>
+    
+            <div class="achievement-card">
+                <h3>🔥Week Warrior</h3>
+            </div>
+
+            <div class="achievement-card">
+                <h3>👑Bloom Queen</h3>
+            </div>
+        </div>
+    </section>
+
+    <section class="mood-section">
+
+        <h2>❤️Mood Tracker</h2>
+
+        <div class="mood-options">
+            <button class="mood-btn" aria-label="Happy">😊</button>
+            <button class="mood-btn" aria-label="Calm">😌</button>
+            <button class="mood-btn" aria-label="Sad">😢</button>
+            <button class="mood-btn" aria-label="Angry">😡</button>
+            <button class="mood-btn" aria-label="Tired">😴</button>
+            <button class="mood-btn" aria-label="Overwhelmed">🤯</button>
+            <button class="mood-btn" aria-label="Confident">😎</button>
+            <button class="mood-btn" aria-label="Grateful">😇</button>
+            <button class="mood-btn" aria-label="Thoughtful">🤔</button>
+        </div>
+    </section>
+    <footer>
+        <p> Made with 💖, by Nonduduzo Ngubane</p>
+    </footer>
+</div>
+
+<script src="script.js"defer></script>
+            
+</body>
+
+</html>
